@@ -17,3 +17,4 @@ a { color: var(--lime); }
 .hero p { color: var(--muted); }
 .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
 .links a { background: var(--tile); padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+.fine { font-size: 0.85rem; color: var(--muted); margin-top: 48px; }
